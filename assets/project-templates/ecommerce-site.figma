@@ -1,0 +1,104 @@
+# Template Site E-commerce
+
+Template Figma complet pour créer des sites e-commerce modernes et performants.
+
+## Pages incluses
+
+### 🏪 Pages principales
+
+#### Page d'accueil
+- Hero section avec CTA
+- Catégories de produits
+- Produits featured
+- Newsletter signup
+- Footer complet
+
+#### Catalogue produits
+- Grille responsive
+- Filtres et tri
+- Pagination
+- Vue produit
+
+#### Panier et checkout
+- Panier avec calculs
+- Process de checkout
+- Confirmation de commande
+
+## Composants inclus
+
+### 🛒 Composants e-commerce
+
+#### Product Card
+```figma
+Variants :
+- Grid view
+- List view
+- Featured
+- Sale badge
+
+Features :
+- Image hover effects
+- Quick add to cart
+- Wishlist heart
+- Rating display
+```
+
+#### Cart components
+```figma
+Shopping cart :
+- Item quantity controls
+- Price calculations
+- Remove items
+- Subtotal display
+
+Checkout forms :
+- Customer information
+- Shipping options
+- Payment methods
+- Order summary
+```
+
+## Design system
+
+### 🎨 Thème e-commerce
+
+#### Couleurs
+```figma
+Primary : #2563EB (Action blue)
+Secondary : #059669 (Success green)
+Accent : #DC2626 (Sale red)
+Warning : #D97706 (Attention orange)
+```
+
+#### Composants optimisés
+```figma
+Performance :
+- Lazy loading images
+- Optimized animations
+- Fast interactions
+- SEO-friendly structure
+
+Conversion :
+- Clear CTAs
+- Trust indicators
+- Social proof
+- Urgency elements
+```
+
+## Conclusion
+
+Template optimisé pour **maximiser les conversions** tout en offrant une **expérience utilisateur fluide** et **accessible**.
+
+## Exercice : Créez un site e-commerce
+
+**Temps estimé : 120 minutes**
+
+1. **Analysez** la structure du template
+2. **Personnalisez** le design selon une marque
+3. **Ajoutez** des interactions de conversion
+4. **Testez** l'expérience mobile
+5. **Optimisez** pour les performances
+
+---
+
+*Template conçu pour des projets e-commerce professionnels avec focus sur UX et conversion.*

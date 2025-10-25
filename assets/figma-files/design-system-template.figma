@@ -1,0 +1,122 @@
+# Template Design System Figma
+
+Ce fichier Figma template contient un système de design complet prêt à l'emploi.
+
+## Structure du template
+
+### 📄 Pages incluses
+
+#### 🎨 Design System
+- **Colors** : Palette de couleurs avec styles
+- **Typography** : Hiérarchie typographique
+- **Components** : Bibliothèque de composants
+- **Icons** : Collection d'icônes SVG
+- **Spacing** : Guide d'espacement et grilles
+
+#### 📱 Templates
+- **Mobile** : Templates pour applications mobiles
+- **Desktop** : Templates pour sites web
+- **Components** : Pages de composants isolés
+
+#### 🧩 Assets
+- **Images** : Placeholders et exemples
+- **Illustrations** : Éléments graphiques
+- **Documentation** : Guide d'utilisation
+
+## Utilisation
+
+### 1. Duplication du template
+```figma
+1. Dupliquez ce fichier dans votre workspace
+2. Renommez selon votre projet
+3. Personnalisez les couleurs et styles
+4. Adaptez les composants à votre marque
+```
+
+### 2. Personnalisation
+```figma
+Couleurs :
+- Modifiez la palette dans "Colors"
+- Appliquez les styles à vos composants
+- Testez l'accessibilité (contraste)
+
+Typographie :
+- Ajustez les styles de texte
+- Importez vos polices personnalisées
+- Vérifiez la lisibilité sur mobile
+```
+
+### 3. Composants
+```figma
+Composants disponibles :
+- Boutons (3 variants, 3 tailles)
+- Formulaires (inputs, selects, checkboxes)
+- Navigation (header, footer, sidebar)
+- Cartes (produit, article, stats)
+- Modales et overlays
+```
+
+## Instructions d'export
+
+### 🖼️ Export d'assets
+```figma
+Images :
+- PNG : @1x, @2x, @3x
+- SVG : Icônes vectorielles
+- PDF : Documentation
+
+Code :
+- CSS : Propriétés de style
+- iOS : Swift code
+- Android : XML layouts
+- React : JSX components
+```
+
+### 📱 Responsive design
+```figma
+Breakpoints :
+- Mobile : 375px
+- Tablet : 768px
+- Desktop : 1440px
+
+Auto-layout :
+- Composants adaptatifs
+- Grilles flexibles
+- Espacement cohérent
+```
+
+## Bonnes pratiques
+
+### ✅ Recommandations
+```figma
+- Utilisez les styles globaux pour la cohérence
+- Testez l'accessibilité avec le plugin Stark
+- Exportez régulièrement vos assets
+- Documentez vos modifications
+- Partagez avec votre équipe
+```
+
+### 🚫 À éviter
+```figma
+- Ne modifiez pas directement les composants masters
+- Évitez les couleurs en dehors de la palette
+- N'utilisez pas de polices non chargées
+- Ne supprimez pas les guides et grilles
+```
+
+## Ressources
+
+### 📚 Documentation
+- [Guide des composants](https://...)
+- [Standards d'accessibilité](https://...)
+- [Principes de responsive design](https://...)
+
+### 🛠️ Outils
+- Plugin Stark (accessibilité)
+- Plugin Autoflow (connexions)
+- Plugin Iconify (icônes)
+- Plugin Unsplash (images)
+
+---
+
+*Ce template est conçu pour accélérer votre workflow de design et garantir la cohérence de votre produit.*

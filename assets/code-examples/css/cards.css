@@ -1,0 +1,304 @@
+/* CSS généré par Figma - Système de cartes */
+
+/* Card de base */
+.card {
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1), 0 1px 2px rgba(0, 0, 0, 0.06);
+  transition: all 200ms ease-out;
+  overflow: hidden;
+  position: relative;
+}
+
+.card:hover {
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+  transform: translateY(-2px);
+}
+
+/* Variantes de cartes */
+.card--elevated {
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1), 0 2px 4px rgba(0, 0, 0, 0.06);
+}
+
+.card--elevated:hover {
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+  transform: translateY(-4px);
+}
+
+.card--outlined {
+  background: transparent;
+  border: 1px solid #e5e7eb;
+  box-shadow: none;
+}
+
+.card--outlined:hover {
+  border-color: #d1d5db;
+  box-shadow: 0 0 0 1px #d1d5db;
+}
+
+.card--flat {
+  background: #f9fafb;
+  box-shadow: none;
+  border: 1px solid #f3f4f6;
+}
+
+.card--flat:hover {
+  background: #f3f4f6;
+}
+
+/* Structure des cartes */
+.card__header {
+  padding: 20px 24px 0;
+}
+
+.card__body {
+  padding: 20px 24px;
+}
+
+.card__footer {
+  padding: 0 24px 20px;
+  margin-top: auto;
+}
+
+.card__image {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 12px 12px 0 0;
+}
+
+.card__title {
+  font-size: 18px;
+  font-weight: 600;
+  color: #111827;
+  margin: 0 0 8px 0;
+  line-height: 1.4;
+}
+
+.card__subtitle {
+  font-size: 14px;
+  font-weight: 500;
+  color: #6b7280;
+  margin: 0 0 12px 0;
+}
+
+.card__description {
+  font-size: 14px;
+  color: #6b7280;
+  line-height: 1.5;
+  margin: 0 0 16px 0;
+}
+
+.card__meta {
+  font-size: 12px;
+  color: #9ca3af;
+  margin: 0;
+}
+
+.card__actions {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  justify-content: flex-end;
+  padding-top: 16px;
+}
+
+.card__badge {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  background: #ef4444;
+  color: #ffffff;
+  padding: 4px 8px;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.card__badge--success {
+  background: #10b981;
+}
+
+.card__badge--warning {
+  background: #f59e0b;
+}
+
+.card__badge--info {
+  background: #3b82f6;
+}
+
+/* Cartes produit */
+.product-card {
+  background: #ffffff;
+  border-radius: 12px;
+  overflow: hidden;
+  transition: all 200ms ease-out;
+}
+
+.product-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+}
+
+.product-card__image {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.product-card__info {
+  padding: 20px;
+}
+
+.product-card__brand {
+  font-size: 12px;
+  color: #6b7280;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  margin-bottom: 4px;
+}
+
+.product-card__name {
+  font-size: 16px;
+  font-weight: 600;
+  color: #111827;
+  margin: 0 0 8px 0;
+}
+
+.product-card__price {
+  font-size: 18px;
+  font-weight: 700;
+  color: #111827;
+  margin: 0 0 12px 0;
+}
+
+.product-card__rating {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  margin-bottom: 16px;
+}
+
+.product-card__stars {
+  color: #fbbf24;
+  font-size: 14px;
+}
+
+.product-card__reviews {
+  font-size: 12px;
+  color: #6b7280;
+  margin-left: 4px;
+}
+
+/* Cartes article */
+.article-card {
+  background: #ffffff;
+  border-radius: 12px;
+  overflow: hidden;
+  transition: all 200ms ease-out;
+}
+
+.article-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+.article-card__image {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+}
+
+.article-card__content {
+  padding: 20px;
+}
+
+.article-card__category {
+  font-size: 12px;
+  color: #3b82f6;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  font-weight: 500;
+  margin-bottom: 8px;
+}
+
+.article-card__title {
+  font-size: 18px;
+  font-weight: 600;
+  color: #111827;
+  line-height: 1.4;
+  margin: 0 0 12px 0;
+}
+
+.article-card__excerpt {
+  font-size: 14px;
+  color: #6b7280;
+  line-height: 1.5;
+  margin: 0 0 16px 0;
+}
+
+.article-card__meta {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 12px;
+  color: #9ca3af;
+}
+
+.article-card__author {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.article-card__avatar {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .card {
+    border-radius: 8px;
+  }
+
+  .card__header,
+  .card__body,
+  .card__footer {
+    padding: 16px 20px;
+  }
+
+  .card__title {
+    font-size: 16px;
+  }
+
+  .card__actions {
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .card__actions .btn {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .product-card__image {
+    height: 160px;
+  }
+
+  .product-card__info {
+    padding: 16px;
+  }
+
+  .article-card__image {
+    height: 120px;
+  }
+
+  .article-card__content {
+    padding: 16px;
+  }
+}

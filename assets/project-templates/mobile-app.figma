@@ -1,0 +1,195 @@
+# Template Application Mobile
+
+Template Figma complet pour créer des applications mobiles modernes et accessibles.
+
+## Fonctionnalités incluses
+
+### 📱 Écrans de l'application
+
+#### Onboarding
+- Écran de bienvenue
+- Fonctionnalités principales
+- Création de compte
+- Connexion
+
+#### Navigation
+- Bottom navigation (5 onglets)
+- Side navigation (drawer)
+- Tab bar (sous-sections)
+- Breadcrumb (navigation contextuelle)
+
+#### Contenu
+- Dashboard/Accueil
+- Liste d'éléments
+- Détail d'élément
+- Profil utilisateur
+- Paramètres
+
+### 🎨 Design System intégré
+
+#### Composants UI
+```figma
+Navigation :
+- Bottom tab bar avec icônes
+- Top navigation bar
+- Side drawer menu
+- Search bar
+
+Actions :
+- Primary buttons
+- Secondary buttons
+- Floating Action Button (FAB)
+- Swipe actions
+
+Content :
+- Cards (image + texte)
+- Lists (avec actions)
+- Forms (inputs, selects)
+- Modals (alertes, confirmation)
+```
+
+#### Styles cohérents
+```figma
+Couleurs :
+- Primary: #4F46E5 (Indigo)
+- Secondary: #10B981 (Emerald)
+- Background: #FFFFFF
+- Text: #111827
+
+Typographie :
+- Headings: Inter Bold (24-32px)
+- Body: Inter Regular (16px)
+- Caption: Inter Medium (14px)
+
+Espacement :
+- Base: 8px
+- Components: 16px
+- Sections: 24px
+```
+
+## Responsive design
+
+### 📐 Breakpoints
+```figma
+Mobile portrait (375px) :
+- Single column layout
+- Large touch targets (44px)
+- Simplified navigation
+- Essential content only
+
+Mobile landscape (667px) :
+- Optimized spacing
+- Enhanced readability
+- Better use of space
+
+Tablet (768px) :
+- Two-column layout where appropriate
+- Enhanced features
+- Sidebar navigation option
+```
+
+## Accessibilité
+
+### ♿ WCAG 2.1 AA
+```figma
+Contraste :
+- Text: 4.5:1 minimum
+- Interactive: 3:1 minimum
+- Focus indicators: Visible
+
+Navigation :
+- Keyboard accessible
+- Screen reader friendly
+- Touch targets 44px minimum
+- Clear focus states
+```
+
+## Prototypage
+
+### 🔗 Interactions
+```figma
+Navigation flows :
+- Bottom tab switching
+- Drawer menu open/close
+- Card tap to detail
+- Swipe gestures
+
+Animations :
+- Page transitions (slide)
+- Button press feedback
+- Loading states
+- Success animations
+```
+
+## Utilisation du template
+
+### 🚀 Démarrage rapide
+```figma
+1. Dupliquez le template
+2. Remplacez le contenu placeholder
+3. Personnalisez les couleurs/styles
+4. Ajoutez vos interactions
+5. Testez l'accessibilité
+6. Exportez pour développement
+```
+
+### 📤 Export développeur
+```figma
+Assets :
+- iOS assets (@1x, @2x, @3x)
+- Android assets (mdpi, hdpi, xhdpi)
+- Web assets (PNG, SVG)
+- Icon fonts
+
+Code :
+- CSS properties
+- React Native styles
+- Flutter components
+- SwiftUI views
+```
+
+## Structure des fichiers
+
+### 📁 Pages organisées
+```figma
+Mobile App Template/
+├── 🎨 Design System/
+│   ├── Colors & Styles
+│   ├── Typography
+│   ├── Components
+│   └── Icons
+├── 📱 Screens/
+│   ├── 01-Onboarding
+│   ├── 02-Dashboard
+│   ├── 03-Navigation
+│   ├── 04-Content
+│   └── 05-Settings
+├── 🧩 Component Library/
+│   ├── Buttons
+│   ├── Forms
+│   ├── Cards
+│   └── Navigation
+└── 📐 Assets/
+    ├── Images
+    ├── Icons
+    └── Documentation
+```
+
+## Ressources
+
+### 📚 Documentation
+- [Mobile Design Guidelines](https://...)
+- [iOS HIG](https://developer.apple.com/design/)
+- [Material Design](https://material.io/design)
+- [Accessibility Guidelines](https://www.w3.org/WAI/WCAG21/quickref/)
+
+### 🛠️ Plugins recommandés
+- Stark (accessibilité)
+- Autoflow (prototypage)
+- Iconify (icônes)
+- Unsplash (images)
+- Design Tokens (cohérence)
+
+---
+
+*Ce template accélère la création d'applications mobiles professionnelles avec un focus sur l'expérience utilisateur et l'accessibilité.*
